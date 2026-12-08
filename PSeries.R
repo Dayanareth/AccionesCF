@@ -2,12 +2,7 @@ library(fpp3)
 library(readxl)
 
 # 1.Importación y Limpieza
-# datos_acciones <- read_excel(
-#  "data/acciones.xls", sheet = 2,
-#  range = cell_limits(c(9, 2), c(NA, 9)))
-
-datos_acciones <- read_excel("/Users/hopeestevez/Documents/Github/AccionesCF/data/acciones.xls",
-  sheet = 2, range = cell_limits(c(9, 2), c(NA, 9)))
+datos_acciones <- read_excel("data/acciones.xls", sheet = 2, range = cell_limits(c(9, 2), c(NA, 9)))
 
 datos_df <- as.data.frame(datos_acciones)
 datos_tbl <- as_tibble(datos_df)
